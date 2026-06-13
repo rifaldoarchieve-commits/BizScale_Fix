@@ -1,0 +1,16 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BizScale logo mark</title>
+  <desc id="desc">Rounded green logo with stylized B and growth arrow.</desc>
+  <rect width="72" height="72" rx="22" fill="url(#paint0_linear)"/>
+  <path d="M23 17.5H38.6C44.1 17.5 48.1 20.7 48.1 25.6C48.1 29.2 46.2 31.7 43.2 33C47.4 34.1 50 37.2 50 41.7C50 47.4 45.5 51.2 38.9 51.2H23V17.5ZM31.1 24.2V30.6H37.4C39.1 30.6 40.1 29.3 40.1 27.4C40.1 25.5 39 24.2 37.2 24.2H31.1ZM31.1 37V44.3H38.2C40.3 44.3 41.7 42.9 41.7 40.7C41.7 38.4 40.2 37 38 37H31.1Z" fill="white"/>
+  <path d="M42.5 48.5L54 37L59 42" stroke="#F2D36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 37H46.5" stroke="#F2D36A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="17.5" cy="54.5" r="3.5" fill="#BFE8C7"/>
+  <circle cx="24.5" cy="58" r="2.2" fill="#F2D36A" opacity="0.9"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="9" y1="8" x2="64" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D7A55"/>
+      <stop offset="1" stop-color="#173F2F"/>
+    </linearGradient>
+  </defs>
+</svg>

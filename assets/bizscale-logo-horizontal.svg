@@ -1,0 +1,16 @@
+<svg width="520" height="120" viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">BizScale horizontal logo</title>
+  <desc id="desc">BizScale wordmark with logo mark and UMKM analytics subtitle.</desc>
+  <rect width="120" height="120" rx="36" fill="url(#paint0_linear)"/>
+  <path d="M38 29H64C73.2 29 80 34.4 80 42.6C80 48.5 76.8 52.8 71.8 54.9C78.8 56.8 83.2 61.9 83.2 69.4C83.2 78.9 75.7 85.2 64.6 85.2H38V29ZM51.5 40.2V50.9H62C64.9 50.9 66.6 48.7 66.6 45.6C66.6 42.4 64.8 40.2 61.8 40.2H51.5ZM51.5 61.6V73.8H63.4C67 73.8 69.3 71.5 69.3 67.8C69.3 64 66.8 61.6 63 61.6H51.5Z" fill="white"/>
+  <path d="M71 80L90 61L98.5 69.5" stroke="#F2D36A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 61H77.5" stroke="#F2D36A" stroke-width="6" stroke-linecap="round"/>
+  <text x="150" y="55" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="850" fill="#172117" letter-spacing="-2">BizScale</text>
+  <text x="151" y="85" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#667465">Website analitik untuk memprediksi keberhasilan dan kesiapan pengembangan UMKM</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="15" y1="12" x2="106" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D7A55"/>
+      <stop offset="1" stop-color="#173F2F"/>
+    </linearGradient>
+  </defs>
+</svg>
